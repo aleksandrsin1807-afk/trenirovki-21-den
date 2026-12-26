@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://aleksandrsin1807-afk.github.io/trenirovki-21-den/sitemap.xml
